@@ -1,0 +1,9 @@
+{
+  "name": "cooking-to-do",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI micro-app that generates a personalized cooking to-do list.",
+  "scripts": {
+    "start": "node --env-file=.env server.js"
+  }
+}
