@@ -4,6 +4,7 @@
   "private": true,
   "description": "AI micro-app that generates a personalized cooking to-do list.",
   "scripts": {
-    "start": "node --env-file=.env server.js"
+    "start": "node server.js",
+    "dev": "node --env-file=.env server.js"
   }
 }
